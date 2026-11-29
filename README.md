@@ -1,5 +1,11 @@
 # Draper TV Shared downloads
 
+**Downloader code: 3238261** — enter it in Downloader, choose **Go**, then select **Download Android APK** on our page.
+
+Short link: https://aftv.news/3238261
+
+The code opens our stable download page, so it can be reused for future versions.
+
 Official distribution files for Draper TV Shared. This repository contains installation information and binary releases. Application source code and release signing keys are not published here.
 
 Current pilot: **1.0.0-rc8**, package `tv.draper.shared`.
