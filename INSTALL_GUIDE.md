@@ -1,8 +1,10 @@
 # Install Draper TV Shared
 
-Pilot APK download: https://github.com/Thedrapersvip/draper-tv-downloads/releases/download/v1.0.0-rc4/draper-tv-shared.apk
+Download page: https://thedrapersvip.github.io/draper-tv-downloads/
 
-This is a release candidate undergoing Fire TV testing. A Downloader numeric code is optional and has not been registered.
+Direct pilot APK: https://github.com/Thedrapersvip/draper-tv-downloads/releases/download/v1.0.0-rc4/draper-tv-shared.apk
+
+The pilot was installed and updated through Downloader on an AFTKA Fire OS7 device. Tests used a synthetic provider/video; other providers and devices require validation. No Downloader numeric code is needed for the URL route.
 
 You need a Fire TV running a supported **Fire OS** version, an internet connection and your own compatible provider login. This APK is intended initially for Fire OS7; other newer Fire OS versions need verification. It cannot run on **Vega OS**, Fire OS5 or Fire OS6. Check Settings → My Fire TV → About for your device/software details. The app supplies no subscription, films or channels.
 

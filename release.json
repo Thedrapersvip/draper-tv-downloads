@@ -6,7 +6,7 @@
   "minSdk": 28,
   "targetSdk": 28,
   "baseHouseholdVersionCode": 46,
-  "status": "public-pilot-update-validation-pending",
+  "status": "public-pilot-native-tested-synthetic-source",
   "sha256": "317486f40bd70e20f2419401940210b7311f4dc3e708c4b1b8454be3ac834925",
   "bytes": 3982444,
   "signingCertificateSha256": "b7f8885fd0c54f5ee756282b07bbf5f529e2a7f36f58ef2fa72d00b309651164",

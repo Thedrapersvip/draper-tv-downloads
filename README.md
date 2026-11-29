@@ -6,7 +6,7 @@ Current pilot: **1.0.0-rc4**, package `tv.draper.shared`.
 
 [Download APK](https://github.com/Thedrapersvip/draper-tv-downloads/releases/download/v1.0.0-rc4/draper-tv-shared.apk) · [Install guide](INSTALL_GUIDE.md) · [Software notices](licenses/NOTICES.txt)
 
-Release candidate: native Fire TV/Downloader validation is in progress. Initial target is Fire OS7 / Android API28. Vega OS and Fire OS5/6 are excluded. Other Fire OS versions need their own validation.
+Pilot installed and updated through actual Downloader on an AFTKA Fire OS7 device. Synthetic-source playback, update persistence and reset checks passed; [pilot results](PILOT_TEST_RESULTS.md). Real-provider and wider-device validation remain pending. Initial target is Fire OS7 / Android API28. Vega OS and Fire OS5/6 are excluded. Other Fire OS versions need their own validation.
 
 Each person supplies their own compatible content provider server address, username and password. Draper TV supplies no channels, films or subscription. Login details are encrypted on the device. Provider artwork is used; enabled previews may contact YouTube. HTTP providers do not encrypt credentials in transit.
 
