@@ -2,7 +2,7 @@
 
 Download page: https://thedrapersvip.github.io/draper-tv-downloads/
 
-Direct pilot APK: https://github.com/Thedrapersvip/draper-tv-downloads/releases/download/v1.0.0-rc7/draper-tv-shared.apk
+Direct pilot APK: https://github.com/Thedrapersvip/draper-tv-downloads/releases/download/v1.0.0-rc8/draper-tv-shared.apk
 
 The pilot was installed and updated through Downloader on an AFTKA Fire OS7 device. Tests used a synthetic provider/video; other providers and devices require validation. No Downloader numeric code is needed for the URL route.
 
@@ -12,7 +12,7 @@ You need a Fire TV running a supported **Fire OS** version, an internet connecti
 2. In Fire TV Settings → My Fire TV → Developer Options, allow **Install unknown apps → Downloader**. Some versions call this Apps from Unknown Sources. If Developer Options is hidden, open About and select the device name seven times, then go Back. Menu labels vary by Fire OS version.
 3. Open Downloader and enter the official HTTPS APK address, or the official numeric code once provided. Download the APK, then choose **Install**.
 4. Open **Draper TV Shared**, choose **Connect provider**, and enter the server address including `https://` (or your provider's required `http://`), username and password. Selecting each field opens the native Fire TV keyboard. Next advances through server and username; Done returns to Connect without submitting automatically. Cancel/Back discards that field’s unsaved edit. These are your provider credentials, not your Amazon or Netflix login. HTTPS protects the connection; HTTP does not.
-5. Wait for the catalogue to load. Set up profile names, pictures and interests using **Set up profiles** or **Manage profiles**. Each profile keeps its own lists and viewing progress.
+5. After connection succeeds, choose **Go to Home**. Catalogue counts appear as films, series and channels load. Browse with the top navigation; your connection is saved for future launches. Set up profile names, pictures and interests using **Set up profiles** or **Manage profiles**. Each profile keeps its own lists and viewing progress.
 6. After installation, delete the downloaded APK if you want to free space. You can disable Downloader's unknown-app installation permission again until you need an update. ADB debugging is not required for this Downloader method.
 
 ## Updates

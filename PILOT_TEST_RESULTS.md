@@ -16,3 +16,9 @@ This remains a pilot. Synthetic tests do not prove every real provider, codec, s
 The owner found that selecting provider fields in rc4 did not open the Fire TV keyboard. Earlier synthetic login tests set field values directly and did not prove native keyboard activation.
 
 rc7 uses native provider text editors opened by physical Select. Twenty-six real-device checks passed: all three native keyboards, focus, Next/Done with the Fire remote Play/Pause shortcut, password masking/exact characters, no automatic login, Back/cancel, reopening and dummy-value cleanup. Native editor windows protect screen capture; passwords are not logged. Thirty shared browser checks, 52 browser regressions and the 19-check artifact/source audit passed. The original household app is unchanged. Real-provider acceptance remains separate from these tests.
+
+## Clear connection handoff and real-provider sample — rc8
+
+rc8 adds an explicit successful-connection screen with Go to Home and live catalogue counts, replacing an unclear toast-only handoff. Its native keyboard/player code is unchanged from rc7. Thirty-six shared browser checks and the 52 browser regressions passed, including error-vs-success distinction, catalogue progress and the explicit Home action. The 19-check source/package audit passed.
+
+The owner entered their password privately. One real provider login and catalogue were accepted in the shared app, and a real VOD sample reached 1:12 of a 1:45:39 film with pause and Back exercised. Credentials and footage screenshots are not published here. This remains a limited sample, not validation of every provider, live/series stream, extended/network condition or Fire OS generation.
