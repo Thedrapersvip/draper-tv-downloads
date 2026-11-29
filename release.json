@@ -1,14 +1,14 @@
 {
   "applicationId": "tv.draper.shared",
   "name": "Draper TV Shared",
-  "versionName": "1.0.0-rc4",
-  "versionCode": 4,
+  "versionName": "1.0.0-rc7",
+  "versionCode": 7,
   "minSdk": 28,
   "targetSdk": 28,
   "baseHouseholdVersionCode": 46,
-  "status": "public-pilot-native-tested-synthetic-source",
-  "sha256": "317486f40bd70e20f2419401940210b7311f4dc3e708c4b1b8454be3ac834925",
-  "bytes": 3982444,
+  "status": "public-pilot-provider-keyboard-fixed",
+  "sha256": "eb326733aa937ae94c81923d17ba943178088c629c78fd3b95273bdc53c31c05",
+  "bytes": 3986540,
   "signingCertificateSha256": "b7f8885fd0c54f5ee756282b07bbf5f529e2a7f36f58ef2fa72d00b309651164",
-  "downloadUrl": "https://github.com/Thedrapersvip/draper-tv-downloads/releases/download/v1.0.0-rc4/draper-tv-shared.apk"
+  "downloadUrl": "https://github.com/Thedrapersvip/draper-tv-downloads/releases/download/v1.0.0-rc7/draper-tv-shared.apk"
 }

@@ -10,3 +10,9 @@ Tested device: Amazon AFTKA, Fire OS7 / Android9 API28, ARM32.
 - Public APK bytes matched the signed local APK before both installations. Current APK SHA256: `317486f40bd70e20f2419401940210b7311f4dc3e708c4b1b8454be3ac834925`.
 
 This remains a pilot. Synthetic tests do not prove every real provider, codec, subtitle format, long-session/network-interruption behaviour or other Fire OS generation. No provider account is supplied. Vega OS and Fire OS5/6 are excluded.
+
+## Provider keyboard fix — rc7
+
+The owner found that selecting provider fields in rc4 did not open the Fire TV keyboard. Earlier synthetic login tests set field values directly and did not prove native keyboard activation.
+
+rc7 uses native provider text editors opened by physical Select. Twenty-six real-device checks passed: all three native keyboards, focus, Next/Done with the Fire remote Play/Pause shortcut, password masking/exact characters, no automatic login, Back/cancel, reopening and dummy-value cleanup. Native editor windows protect screen capture; passwords are not logged. Thirty shared browser checks, 52 browser regressions and the 19-check artifact/source audit passed. The original household app is unchanged. Real-provider acceptance remains separate from these tests.
