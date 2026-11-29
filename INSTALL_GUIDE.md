@@ -1,6 +1,6 @@
 # Install Draper TV Shared
 
-Pilot APK download: https://github.com/Thedrapersvip/draper-tv-downloads/releases/download/v1.0.0-rc3/draper-tv-shared.apk
+Pilot APK download: https://github.com/Thedrapersvip/draper-tv-downloads/releases/download/v1.0.0-rc4/draper-tv-shared.apk
 
 This is a release candidate undergoing Fire TV testing. A Downloader numeric code is optional and has not been registered.
 
