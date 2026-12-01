@@ -1,3 +1,20 @@
+# Current pilot — 1 December 2026
+
+Current published build: **1.0.0-rc27/code27**. Same package and signing certificate as earlier Shared releases; updated over the saved account on an AFTKA Fire OS7 / Android9 device.
+
+- 56 rc27 native checks passed: remote motion/focus/Back, cached Home with background workers busy, profile feedback/progress preservation, native artwork queue/deduplication/cancellation/cache/WebView decoding, and real-provider TV guide/future-day navigation.
+- 309 controlled browser checks,20 queue concurrency checks and27 package/source checks passed. Native and browser evidence have different scopes.
+- The same synthetic24-row/48-command remote fixture ran on rc26 and rc27. Handler95th percentile changed64.3ms→7.9ms; animation callback-gap95th percentile changed66.8ms→16.8ms. These are single controlled WebView runs, not physical input-to-presented-pixel or universal FPS guarantees.
+-  Earlier targeted native tests cover Search/profile keyboard Back, playback recovery with controlled synthetic streams and programme-aware pause/ratings. A prior real-provider VOD sample was accepted; real guide metadata was sampled. No footage/account details are published.
+-  Saved account/install identity, UI preferences, progress and ratings were preserved by the rc27 tests. The separate household app remained unchanged. Test helpers and device-local fixtures were removed.
+-  APK SHA256: `c45948a92758cae81253ee1a8791be2b6636cc78bfa337168cbb87363447eb41`.
+
+This remains a pilot. Other Fire OS/hardware, codecs/providers and extended real-world viewing require their own acceptance. No content/provider account is included. Fire OS5/6 and Vega OS are excluded.
+
+Historical rc3–rc8 results follow; their version/hash statements describe those earlier releases.
+
+- --
+
 # Fire TV pilot results — 29 November 2026
 
 Tested device: Amazon AFTKA, Fire OS7 / Android9 API28, ARM32.

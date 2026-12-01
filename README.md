@@ -1,23 +1,21 @@
 # Draper TV Shared downloads
 
-**Downloader code: 3238261** — enter it in Downloader, choose **Go**, then select **Download Android APK** on our page.
+**Downloader code: 3238261** — enter it in Downloader, choose **Go**, then select **Download Android APK**.
 
-Short link: https://aftv.news/3238261
+[Download page](https://thedrapersvip.github.io/draper-tv-downloads/) · [Short link](https://aftv.news/3238261)
 
-The code opens our stable download page, so it can be reused for future versions.
+Current pilot: **1.0.0-rc27**, package `tv.draper.shared`.
 
-Official distribution files for Draper TV Shared. This repository contains installation information and binary releases. Application source code and release signing keys are not published here.
+[Download APK](https://github.com/Thedrapersvip/draper-tv-downloads/releases/download/v1.0.0-rc27/draper-tv-shared.apk) · [Install guide](INSTALL_GUIDE.md) · [What's new](RELEASE_NOTES.md) · [Pilot results](PILOT_TEST_RESULTS.md) · [Software notices](licenses/NOTICES.txt)
 
-Current pilot: **1.0.0-rc8**, package `tv.draper.shared`.
+This release includes the full TV guide and channel logos, programme-aware pause screens, profile ratings, keyboard fixes, update notices and smoother cached browsing. Existing rc8 or earlier installations need one manual update through Downloader. Install over the existing Shared app to retain its saved account, profiles, lists and progress; the Android installer needs confirmation. Do not uninstall before updating.
 
-[Download APK](https://github.com/Thedrapersvip/draper-tv-downloads/releases/download/v1.0.0-rc8/draper-tv-shared.apk) · [Install guide](INSTALL_GUIDE.md) · [Software notices](licenses/NOTICES.txt)
+Tested on an AFTKA Fire OS7 device, with controlled native checks and sampled real-provider metadata/playback. Wider devices/providers/codecs and extended viewing remain pilot validation. The initial target is Fire OS7 / Android API28; other newer Fire OS generations need verification. Fire OS5/6 and Vega OS are excluded.
 
-Pilot installed and updated through actual Downloader on an AFTKA Fire OS7 device. Synthetic-source playback, update persistence and reset checks passed; [pilot results](PILOT_TEST_RESULTS.md). Real-provider and wider-device validation remain pending. Initial target is Fire OS7 / Android API28. Vega OS and Fire OS5/6 are excluded. Other Fire OS versions need their own validation.
+Each person supplies their own compatible provider server address, username and password. Draper TV supplies no channels, films or subscription. Login details are encrypted on the device. Provider artwork and the attributed station logo pack are used; enabled previews can contact YouTube. HTTP provider connections are unencrypted in transit.
 
-Each person supplies their own compatible content provider server address, username and password. Draper TV supplies no channels, films or subscription. Login details are encrypted on the device. Provider artwork is used; enabled previews may contact YouTube. HTTP providers do not encrypt credentials in transit.
+This app installs separately from the household Draper TV app. It checks the official release feed and offers an update notice when a newer compatible release is available; Settings includes a manual check. Installation remains a confirmed action through Downloader. Settings also offers an explicitly confirmed local reset.
 
-This shared app installs separately from the household Draper TV app. Updates are manual: install a later official shared APK over the existing shared app to retain local data. Do not uninstall unless you accept losing that app's local settings/history. Settings offers an explicitly confirmed local reset.
+Signed APK SHA256: `c45948a92758cae81253ee1a8791be2b6636cc78bfa337168cbb87363447eb41`.
 
-Signed APK SHA256: `5bbe63aed776b3ebf6cbff77aec031cc7108a93b779552929b3491e1fc9a4502`.
-
-Copyright remains with the respective owners. Third-party software notices and licences are included; this repository does not grant a source-code licence for the application.
+This repository contains distribution information and binary releases. Application source code, signing keys and account data are not published here. Copyright remains with the respective owners; bundled third-party notices do not grant a source-code licence for the application.

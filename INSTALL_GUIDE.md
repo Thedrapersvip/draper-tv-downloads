@@ -8,7 +8,7 @@ The code opens our stable download page, so it can be reused for future versions
 
 Download page: https://thedrapersvip.github.io/draper-tv-downloads/
 
-Direct pilot APK: https://github.com/Thedrapersvip/draper-tv-downloads/releases/download/v1.0.0-rc8/draper-tv-shared.apk
+Direct pilot APK: https://github.com/Thedrapersvip/draper-tv-downloads/releases/download/v1.0.0-rc27/draper-tv-shared.apk
 
 The pilot was installed and updated through Downloader on an AFTKA Fire OS7 device. Tests used a synthetic provider/video; other providers and devices require validation.
 
@@ -23,7 +23,13 @@ You need a Fire TV running a supported **Fire OS** version, an internet connecti
 
 ## Updates
 
-Download the new APK from the same official address/code and install it over **Draper TV Shared**. Keep the app installed to retain its local data. There is no automatic updater in this release. If Android reports a package/signature conflict, obtain the correct shared release; do not uninstall to work around it unless you accept losing local settings/history.
+If you have rc8 or an earlier release, download and install the current APK once manually to gain update notices. Once the new version is installed, Draper TV checks its official release file when opened and periodically while open. A newer compatible release displays an Update available notice and a navigation button. Automatic notices wait while playing a programme, searching or editing a profile. Choose Later to keep watching; Settings → Check for updates checks again on request.
+
+Choose Open Downloader from the notice, enter code **3238261**, download the new APK and install it over **Draper TV Shared**. The Fire TV installer still needs your confirmation. Keep the app installed to retain its login, profiles and viewing progress. A connection failure does not prevent ordinary viewing; try the Settings check later. The app does not silently install updates or send provider credentials with its update checks.
+
+The current published release, rc27, includes update notices. Releases rc8 and earlier have no in-app update checker, so they cannot notify you about this first update.
+
+If Android reports a package/signature conflict, obtain the correct shared release; do not uninstall to work around it unless you accept losing local settings/history.
 
 ## Changing accounts or resetting
 

@@ -6,8 +6,9 @@ Individual coordinates and download provenance: DEPENDENCIES.json.
 Geist 1.800: Copyright 2024 The Geist Project Authors (https://github.com/vercel/geist-font).
 Font licensed under SIL Open Font License 1.1. See GEIST-OFL.txt.
 
-Channel artwork is requested from the user's connected provider. This shared package does not
-redistribute the household app's third-party broadcaster logo image collection. Any channel marks
-shown in the provider catalogue remain the property of their respective owners.
+Live TV includes a source-checked station logo pack from the local app, with provider artwork and
+readable text fallbacks for other channels. Individual artwork sources and SHA256 hashes are in
+CHANNEL_LOGOS_SOURCES.json. Catalogue sources: https://github.com/iptv-org/api and
+https://github.com/tv-logo/tv-logos . Channel marks remain the property of their respective owners.
 Generated fox, owl, panda, robot and bunny profile images are original project assets.
 No Netflix logo, Netflix catalogue, Netflix credentials, household profiles or bundled films are supplied.
